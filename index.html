@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Proporção de Imagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Proporção de Imagem</h1>
+
+        <div class="upload-section">
+            <label for="imageUpload">Use uma imagem para obter as dimensões:</label>
+            <input type="file" id="imageUpload" accept="image/*">
+        </div>
+
+        <div class="manual-input-section">
+            <h2>Ou insira as dimensões manualmente</h2>
+            <div class="input-group">
+                <label for="currentWidth">Largura Atual:</label>
+                <input type="number" id="currentWidth" placeholder="px">
+            </div>
+            <div class="input-group">
+                <label for="currentHeight">Altura Atual:</label>
+                <input type="number" id="currentHeight" placeholder="px">
+            </div>
+        </div>
+
+        <div class="new-dimension-section">
+            <h2>Insira a nova dimensão</h2>
+            <p>Preencha um dos campos abaixo para calcular o outro.</p>
+            <div class="input-group">
+                <label for="newWidth">Nova Largura:</label>
+                <input type="number" id="newWidth" placeholder="px">
+            </div>
+            <div class="input-group">
+                <label for="newHeight">Nova Altura:</label>
+                <input type="number" id="newHeight" placeholder="px">
+            </div>
+        </div>
+
+        <div id="result" class="result-section">
+            <h2>Resultado</h2>
+            <p>A nova dimensão proporcional aparecerá aqui.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
